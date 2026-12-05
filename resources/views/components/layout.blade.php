@@ -12,23 +12,19 @@
 </head>
 <body class="h-full">
 
-<div class="min-h-full">
+<div class="flex min-h-full flex-col">
 
     <x-navbar></x-navbar>
 
     <x-header>{{ $title }}</x-header>
 
-    <main>
-        <div class="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
-            <!-- Replace with your content -->
-            <div class="px-4 py-6 sm:px-0">
-                <div class="border-4 border-dashed border-gray-200 rounded-lg h-96">
-                    {{$slot}}
-                </div>
-            </div>
-            <!-- /End replace -->
+    <main class="flex-1">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+            {{$slot}}
         </div>
     </main>
+
+    <x-footer></x-footer>
 </div>
 </body>
 </html>
