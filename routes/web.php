@@ -4,6 +4,7 @@ use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Frontend\ServiceBookingController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\Frontend\StatusController;
 
 Route::get('/', function () {
     return view('dashboard',['title' =>'Beranda' ]);
@@ -18,9 +19,8 @@ Route::post('/service', [ServiceBookingController::class, 'store'])->name('servi
 
 Route::get('/service/sukses/{booking}', [ServiceBookingController::class, 'success'])->name('service.success');
 
-Route::get('/status', function () {
-    return view('status', ['title' => 'Cek Status']);
-})->name('status');
+Route::get('/status', [StatusController::class, 'index'])->name('status');
+Route::post('/status', [StatusController::class, 'check'])->name('status.check');
 
 Route::get('/contact', function () {
     return view('contact', ['title' => 'Contact']);

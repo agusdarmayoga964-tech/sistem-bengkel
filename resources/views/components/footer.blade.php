@@ -41,7 +41,7 @@
         </div>
 
         <div class="mt-10 border-t border-gray-800 pt-6 text-center text-sm text-gray-500">
-            &copy;  BengkelKu. Percayakan perawatan Kendaraan mu kepada Kami.
+            &copy;  BengkelKu. Percayakan Perawatan Kendaraan mu pada Kami.
         </div>
     </div>
 </footer>

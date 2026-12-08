@@ -44,7 +44,7 @@
         </div>
     </section>
 
-    <section class="mt-12">
+    <section class="mt-12  bg-white p-8 md:p-10">
         <div class="text-center">
             <h3 class="text-2xl md:text-3xl font-bold text-gray-900"> Layanan Kami</h3>
             <p class="mt-2" text-gray-600>Kami hadir sebagai solusi perawatan dan perbaikan untuk kendaraan anda</p>
@@ -69,24 +69,24 @@
         </div>
     </section>
 
-    <section class="mt-12 bg-white p-8 md:p-10">
+    <section class="mt-12">
         <h3 class="text-2xl font-bold text-center text-gray-900"> Cara Daftar Service</h3>
         <div class="mt-8 grid gap-6 md:grid-cols-3">
-            <div class="text-center">
+            <div class="text-center bg-white rounded-lg shadow-sm p-6">
                 <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-indigo-600 text-lg font-bold text-white">
                     1
                 </div>
                 <h4 class="mt-4 font-semibold text-gray-900"> Selamat Datang & Isi Data</h4>
                 <p class="mt-1 text-sm text-gray-600"> Bawa kendaraananda & isi form pendaftaran di bengkel</p>
             </div>
-            <div class="text-center">
+            <div class="text-center bg-white rounded-lg shadow-sm p-6">
                 <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-indigo-600 text-lg font-bold text-white">
                     2
                 </div>
                 <h4 class="mt-4 font-semibold text-gray-900"> Dapat Kode</h4>
                 <p class="mt-1 text-sm text-gray-600">Simpan kode pendaftaran dari petugas</p>
             </div>
-            <div class="text-center">
+            <div class="text-center bg-white rounded-lg shadow-sm p-6">
                 <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-indigo-600 text-lg font-bold text-white">
                     3
                 </div>
