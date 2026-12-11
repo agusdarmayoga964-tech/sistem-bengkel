@@ -1,7 +1,7 @@
 <x-layout>
     <x-slot:title>{{ $title }}</x-slot:title>
 
-    <section class="rounded-2xl bg-gradient-to-br from-indigo-600 to-indigo-800 text-white p-8 md:p-14">
+    <section class="rounded-2xl bg-gradient-to-br from-indigo-600 to-indigo-800 text-white p-8 md:p-10">
         <h2 class="text-3xl md:text-4xl font-bold">Pantau Progres Kendaraan Mu Sekarang</h2>
         <p class="mt-2 text-indigo-100 max-w-3xl">
             Masukkan kode booking dan nomor HP untuk melihat status pengerjaan terkini.
